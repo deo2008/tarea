@@ -1,0 +1,14 @@
+C:\Users\LAP09\source\repos\lolqmal\bin\Debug\net10.0\lolqmal.exe
+C:\Users\LAP09\source\repos\lolqmal\bin\Debug\net10.0\lolqmal.deps.json
+C:\Users\LAP09\source\repos\lolqmal\bin\Debug\net10.0\lolqmal.runtimeconfig.json
+C:\Users\LAP09\source\repos\lolqmal\bin\Debug\net10.0\lolqmal.dll
+C:\Users\LAP09\source\repos\lolqmal\bin\Debug\net10.0\lolqmal.pdb
+C:\Users\LAP09\source\repos\lolqmal\obj\Debug\net10.0\lolqmal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LAP09\source\repos\lolqmal\obj\Debug\net10.0\lolqmal.AssemblyInfoInputs.cache
+C:\Users\LAP09\source\repos\lolqmal\obj\Debug\net10.0\lolqmal.AssemblyInfo.cs
+C:\Users\LAP09\source\repos\lolqmal\obj\Debug\net10.0\lolqmal.csproj.CoreCompileInputs.cache
+C:\Users\LAP09\source\repos\lolqmal\obj\Debug\net10.0\lolqmal.dll
+C:\Users\LAP09\source\repos\lolqmal\obj\Debug\net10.0\refint\lolqmal.dll
+C:\Users\LAP09\source\repos\lolqmal\obj\Debug\net10.0\lolqmal.pdb
+C:\Users\LAP09\source\repos\lolqmal\obj\Debug\net10.0\lolqmal.genruntimeconfig.cache
+C:\Users\LAP09\source\repos\lolqmal\obj\Debug\net10.0\ref\lolqmal.dll
